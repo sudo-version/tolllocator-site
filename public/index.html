@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TollLocator — All-India toll plazas, fares &amp; trip cost, offline</title>
+  <meta name="description" content="Find 1,674 toll plazas across 25 states and UTs. Published car and vehicle fares, an interactive India map, nearby plazas and a trip cost estimator — free for Android, works offline.">
+  <meta name="theme-color" content="#0A1D38">
+  <meta property="og:title" content="TollLocator — Know your toll before the road.">
+  <meta property="og:description" content="All-India toll plazas, FASTag fares, a clustered map and a trip cost estimator — offline.">
+  <meta property="og:url" content="https://tolllocator.cloud.run/">
+  <meta property="og:image" content="https://tolllocator.cloud.run/assets/feature-graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://tolllocator.cloud.run/">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="TollLocator home">
+        <img src="assets/icon.png" alt="" width="38" height="38">
+        <span class="brand-name">TollLocator</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#gallery">Screenshots</a>
+        <a href="#coverage">Coverage</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="nav-cta" href="downloads/TollLocator-1.0.0.apk" download>Download APK</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <svg class="hero-road" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M760 -40 C 1080 130, 640 360, 1180 520 S 1520 610, 1500 660" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="3" stroke-dasharray="20 18" stroke-linecap="round"/>
+        <path d="M-40 520 C 260 420, 300 590, 560 660" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="3" stroke-dasharray="20 18" stroke-linecap="round"/>
+      </svg>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow-pill"><span class="pulse-dot" aria-hidden="true"></span> Made for Android · Works offline</p>
+          <h1>Know your toll <span class="accent">before the road.</span></h1>
+          <p class="lead">1,674 toll plazas across 25 states &amp; UTs in your pocket — published fares for every vehicle class, a clustered all-India map and a trip cost estimator that works without a network.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="downloads/TollLocator-1.0.0.apk" download>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Download APK <span class="btn-meta">2.3 MB</span>
+            </a>
+            <a class="btn btn-ghost" href="#features">See what's inside</a>
+          </div>
+          <p class="micro">Android 7.0+ · No account · No ads · No trackers</p>
+          <dl class="hero-stats">
+            <div><dt>1,674</dt><dd>Toll plazas</dd></div>
+            <div><dt>25</dt><dd>States &amp; UTs</dd></div>
+            <div><dt>1,215</dt><dd>Full rate cards</dd></div>
+            <div><dt>0</dt><dd>Trackers</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="glow glow-one"></div>
+          <div class="glow glow-two"></div>
+          <div class="phone-frame">
+            <img src="assets/screenshots/home.png" alt="" width="1080" height="2400">
+          </div>
+          <div class="float-card float-fare">
+            <span class="float-icon">₹</span>
+            <span><small>Khalapur Toll Plaza</small><strong>Car ₹80 · Verified</strong></span>
+          </div>
+          <div class="float-card float-trip">
+            <small>TRIP ESTIMATE</small>
+            <strong>₹200</strong>
+            <span>3 plazas · Single journey</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="strip" aria-label="Highlights">
+      <div class="wrap strip-inner">
+        <span>Offline-first database</span>
+        <span>OpenStreetMap</span>
+        <span>7 vehicle classes</span>
+        <span>Dark mode</span>
+        <span>On-device location only</span>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Everything for the highway</p>
+          <h2>One app. Every toll question answered.</h2>
+          <p>Built for drivers, cabbies, fleet managers and road-trippers — designed to be useful even when the signal drops.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon icon-mint">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Search that speaks Indian highways</h3>
+            <p>Try “Khalapur”, “NH 44”, “nh44”, a state or a toll plaza code. Filter results to national highways, expressways or state roads.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon icon-saffron">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M7 4 5 8m12-4 2 4M4 8h16M6 8c0 5 2.5 9 6 12 3.5-3 6-7 6-12M9.5 12h5m-5 3h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Every fare, every vehicle</h3>
+            <p>Published single, return and monthly tariffs for cars, LCVs, buses, trucks, multi-axle and heavy vehicles — with effective dates and concessions.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon icon-blue">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 7h8M8 12h2m4 0h2M8 16h2m4 0h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Trip cost estimator</h3>
+            <p>Add the plazas on your route, pick a vehicle and journey type, and get an instant total. Closed-loop and no-rate plazas are listed separately, never hidden.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon icon-mint">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Clustered all-India map</h3>
+            <p>A fast OpenStreetMap with smart clusters. Filter by state or highway, tap a cluster to zoom in and a pin for full details.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon icon-saffron">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </span>
+            <h3>Nearby in one tap</h3>
+            <p>Optionally allow location to sort mapped plazas by straight-line distance. The coordinates are used on your phone and never uploaded.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon icon-blue">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15ZM4 20.5A2.5 2.5 0 0 0 6.5 23H20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 8h8M8 12h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>FASTag &amp; emergency guide</h3>
+            <p>Plain-language FASTag basics, closed-loop explainers and tap-to-call helplines — 112, 108, 1033 and 1073 — plus operator contacts where published.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="gallery">
+      <div class="wrap">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow">A look inside</p>
+            <h2>Designed for the driver's seat.</h2>
+          </div>
+          <p class="gallery-hint">Swipe to explore →</p>
+        </div>
+      </div>
+      <div class="gallery-scroller" tabindex="0" aria-label="App screenshots, scroll horizontally">
+        <figure class="shot">
+          <img src="assets/screenshots/home.png" alt="TollLocator home screen with search, nearby tools and state cards" loading="lazy" width="1080" height="2400">
+          <figcaption>Home · all of India at a glance</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshots/detail.png" alt="Shahpur Kalyanpur toll plaza detail with fare table" loading="lazy" width="1080" height="2400">
+          <figcaption>Full rate card for 7 vehicle classes</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshots/map.png" alt="Clustered toll map of India on OpenStreetMap" loading="lazy" width="1080" height="2400">
+          <figcaption>Clustered toll map of India</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshots/trip.png" alt="Trip cost estimator with two plazas totalling ₹165" loading="lazy" width="1080" height="2400">
+          <figcaption>Trip estimate with a clear breakdown</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshots/search.png" alt="Searching NH 48 inside the trip plaza picker" loading="lazy" width="1080" height="2400">
+          <figcaption>Search by highway inside the trip picker</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshots/guide.png" alt="FASTag guide and common questions" loading="lazy" width="1080" height="2400">
+          <figcaption>FASTag guide &amp; emergency helplines</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshots/states.png" alt="Browse toll plazas by state and union territory" loading="lazy" width="1080" height="2400">
+          <figcaption>Browse 25 states &amp; UTs by region</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshots/nearby.png" alt="Nearby toll plazas sorted by distance from Delhi" loading="lazy" width="1080" height="2400">
+          <figcaption>Nearby plazas, sorted on-device</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshots/home-dark.png" alt="TollLocator home screen in dark mode" loading="lazy" width="1080" height="2400">
+          <figcaption>Dark mode, easy on night drives</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- COVERAGE -->
+    <section class="section" id="coverage">
+      <div class="wrap">
+        <div class="coverage-panel">
+          <div class="coverage-copy">
+            <p class="eyebrow">Coverage &amp; data</p>
+            <h2>1,674 plazas. 25 states &amp; UTs. Zero guesswork.</h2>
+            <p>The bundled snapshot is dated <strong>07 July 2026</strong> and comes from NHAI RajMargyatra plus curated state sources, normalised into one clean offline database.</p>
+            <ul class="check-list">
+              <li><strong>1,671 plazas mapped</strong> with validated coordinates inside India.</li>
+              <li><strong>1,215 full rate cards</strong> including 6 independently verified records.</li>
+              <li><strong>279 highway labels</strong> with old numbers mapped to the current NH / NE numbering.</li>
+              <li><strong>Honest gaps:</strong> closed-loop plazas, inactive plazas and records without a published rate are clearly labelled — not filled with guesses.</li>
+            </ul>
+            <div class="coverage-links">
+              <a class="btn btn-dark-outline" href="https://github.com/ForceGT/india-toll-plazas" target="_blank" rel="noopener">Source dataset ↗</a>
+              <a class="btn btn-dark-outline" href="https://rajmargyatra.nhai.gov.in" target="_blank" rel="noopener">NHAI RajMargyatra ↗</a>
+            </div>
+          </div>
+          <div class="coverage-states" aria-label="Plazas by state">
+            <h3>Plazas by state / UT</h3>
+            <div class="state-grid">
+              <div><span>Rajasthan</span><strong>391</strong></div>
+              <div><span>Maharashtra</span><strong>203</strong></div>
+              <div><span>Uttar Pradesh</span><strong>134</strong></div>
+              <div><span>Madhya Pradesh</span><strong>110</strong></div>
+              <div><span>Tamil Nadu</span><strong>106</strong></div>
+              <div><span>Andhra Pradesh</span><strong>103</strong></div>
+              <div><span>Gujarat</span><strong>97</strong></div>
+              <div><span>Haryana</span><strong>88</strong></div>
+              <div><span>Karnataka</span><strong>68</strong></div>
+              <div><span>Telangana</span><strong>67</strong></div>
+              <div><span>Punjab</span><strong>44</strong></div>
+              <div><span>Bihar</span><strong>43</strong></div>
+              <div><span>Odisha</span><strong>38</strong></div>
+              <div><span>West Bengal</span><strong>32</strong></div>
+              <div><span>Uttarakhand</span><strong>28</strong></div>
+              <div><span>Chhattisgarh</span><strong>25</strong></div>
+              <div><span>Jharkhand</span><strong>24</strong></div>
+              <div><span>Delhi</span><strong>21</strong></div>
+              <div><span>Himachal Pradesh</span><strong>15</strong></div>
+              <div><span>Assam</span><strong>12</strong></div>
+              <div><span>Kerala</span><strong>11</strong></div>
+              <div><span>Jammu &amp; Kashmir</span><strong>8</strong></div>
+              <div><span>Meghalaya</span><strong>4</strong></div>
+              <div><span>Goa</span><strong>1</strong></div>
+            </div>
+            <p class="state-note">Plus one shared Punjab &amp; Haryana record. Other states/UTs have no rows in the current open snapshot and are not shown.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST -->
+    <section class="section trust-section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Built to be trusted</p>
+          <h2>Private by design. Transparent by default.</h2>
+        </div>
+        <div class="trust-grid">
+          <article class="trust-card">
+            <span class="feature-icon icon-mint">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 2.9 8.4 7 10 4.1-1.6 7-5.5 7-10V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>No account. No ads. No analytics.</h3>
+            <p>Favourites, your trip and recent searches stay in the app's private storage. Location is used only on-device for Nearby and is never uploaded. <a href="privacy.html">Read the privacy policy</a>.</p>
+          </article>
+          <article class="trust-card">
+            <span class="feature-icon icon-saffron">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="19" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </span>
+            <h3>Every record shows its source</h3>
+            <p>Each plaza lists its source (NHAI RajMargyatra or a curated state source), snapshot date, record ID and whether the tariff card is full, basic or verified. Corrections go straight to the open dataset.</p>
+          </article>
+          <article class="trust-card">
+            <span class="feature-icon icon-blue">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v5m0 3h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Independent &amp; honest about limits</h3>
+            <p>TollLocator is not affiliated with NHAI, MoRTH or any operator. Fares are indicative and may change — the rate board at the plaza always wins. Unmapped, inactive and closed-loop records are marked, not hidden.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD CTA -->
+    <section class="cta-section" id="download">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <p class="eyebrow eyebrow-light">Free for Android</p>
+            <h2>Carry the whole highway in your pocket.</h2>
+            <p>Download the 2.3 MB APK and try it on your next drive. Works offline; the map loads tiles only when you open it.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-large" href="downloads/TollLocator-1.0.0.apk" download>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Download TollLocator
+            </a>
+            <span class="cta-note">Version 1.0.0 · Android 7.0+ · Signed release build · Google Play submission in progress</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="TollLocator home">
+          <img src="assets/icon.png" alt="" width="36" height="36">
+          <span class="brand-name brand-light">TollLocator</span>
+        </a>
+        <p>All-India toll plazas, fares and trip costs — offline first, private by design.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="#features">Features</a>
+        <a href="#gallery">Screenshots</a>
+        <a href="#coverage">Coverage</a>
+        <a href="downloads/TollLocator-1.0.0.apk" download>Download APK</a>
+      </div>
+      <div>
+        <h4>Data &amp; legal</h4>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="https://github.com/ForceGT/india-toll-plazas" target="_blank" rel="noopener">Open dataset ↗</a>
+        <a href="https://rajmargyatra.nhai.gov.in" target="_blank" rel="noopener">NHAI RajMargyatra ↗</a>
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap © ↗</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© <span data-year>2026</span> TollLocator</p>
+      <p class="footer-fine">Independent utility. Not affiliated with or endorsed by NHAI, MoRTH, any toll operator or the upstream dataset maintainers. Toll data snapshot: 07 Jul 2026. Always confirm fares at the plaza.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

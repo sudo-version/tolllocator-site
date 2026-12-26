@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: tolllocator
+    runtime: static
+    buildCommand: "echo Static site - no build step required"
+    staticPublishPath: ./public
+    routes:
+      - type: redirect
+        source: /privacy
+        destination: /privacy.html
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /downloads/*
+        name: Cache-Control
+        value: public, max-age=3600
