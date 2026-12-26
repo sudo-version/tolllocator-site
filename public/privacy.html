@@ -40,7 +40,7 @@
     <section class="legal-hero">
       <div class="wrap">
         <h1>Privacy Policy</h1>
-        <p>TollLocator is built to work without an account, without ads and without analytics. This page explains every piece of data the app touches — in plain language.</p>
+        <p>TollLocator is built to work without an account, without ads and without analytics. It is also fully offline — the app does not request internet access. This page explains every piece of data the app touches — in plain language.</p>
         <div class="legal-meta">
           <span>Effective 26 December 2026</span>
           <span>App: TollLocator (com.tolllocator)</span>
@@ -57,12 +57,12 @@
           <div class="legal-summary" aria-label="Summary">
             <div><strong>Location</strong><span>Used only on-device when you open Nearby to sort plazas by distance. Never uploaded, never stored by us.</span></div>
             <div><strong>Saved data</strong><span>Favourites, your trip, recent searches and vehicle choice live in private app storage on your phone.</span></div>
-            <div><strong>Map tiles</strong><span>Loaded directly from OpenStreetMap only when you open Toll map. OpenStreetMap sees your IP address like any website.</span></div>
+            <div><strong>India-only map</strong><span>Bundled offline with official NIC Bharat Maps / Survey of India-derived state boundaries and an open-source National Highways overlay. No map tiles or network requests.</span></div>
             <div><strong>No trackers</strong><span>No advertising IDs, no crash analytics, no attribution SDKs, no accounts, no servers receiving your data.</span></div>
           </div>
 
           <h2>1. Who we are</h2>
-          <p>TollLocator is an independent Android utility that helps drivers look up Indian toll plazas, published fares, approximate locations and highway helplines. It is not affiliated with NHAI, MoRTH or any toll operator. For privacy questions, use the developer contact details shown on the TollLocator Google Play listing.</p>
+          <p>TollLocator is an independent Android utility that helps drivers look up Indian toll plazas, published fares, approximate locations and highway helplines. It is not affiliated with NHAI, MoRTH, NIC, Survey of India or any toll operator. For privacy questions, use the developer contact details shown on the TollLocator Google Play listing.</p>
 
           <h2>2. Location</h2>
           <p>With your permission, the app reads your device's location through Android's system location service (GPS and/or network provider) while you are on the <strong>Nearby</strong> screen. Those coordinates are used on your phone to calculate straight-line distances to mapped toll plazas and sort the list.</p>
@@ -71,7 +71,7 @@
             <li>You can deny permission, choose approximate location, or revoke access at any time in Android Settings → Apps → TollLocator → Permissions.</li>
             <li>The app does not request background location.</li>
             <li>We do not store a location history and do not transmit your coordinates to us or to any third party.</li>
-            <li>When the map is open, OpenStreetMap's tile servers separately receive your IP address and basic request information as any website would.</li>
+            <li>The app has no internet permission, so it cannot transmit your location anywhere.</li>
           </ul>
 
           <h2>3. Data stored on your device</h2>
@@ -80,15 +80,13 @@
             <li>toll plazas you bookmark;</li>
             <li>plazas in your saved trip, plus the selected vehicle class and journey type;</li>
             <li>up to six recent search terms;</li>
-            <li>map tile cache managed by the osmdroid library.</li>
           </ul>
           <p>This data may be included in Android's own cloud backup or device-to-device transfer if you have enabled those device features; those backups are controlled by your Google account and device settings. You can remove local data at any time by clearing the app's storage or uninstalling the app.</p>
 
           <h2>4. Network connections</h2>
           <ul>
-            <li><strong>Map tiles:</strong> opening Toll map loads imagery from OpenStreetMap (<code>tile.openstreetmap.org</code>). Requests necessarily include your IP address and basic device information, and are subject to the OpenStreetMap Foundation's policies.</li>
-            <li><strong>Toll data:</strong> the plaza database is bundled inside the app and is never downloaded at runtime. Search, plaza details, favourites, the trip calculator and the guide work offline.</li>
-            <li><strong>External links:</strong> buttons such as “Open dataset on GitHub”, “NHAI RajMargyatra”, “Report an issue” or Google Maps links open your browser or the relevant app, where that service's own privacy policy applies.</li>
+            <li><strong>No runtime network access:</strong> the toll plaza database and the India-only vector map (official NIC Bharat Maps state/UT boundaries derived from Survey of India data, plus the MIT-licensed datta07/INDIAN-SHAPEFILES national-highway overlay) are bundled inside the app. Search, plaza details, favourites, the trip calculator, the map and the guide all work offline. The app does not declare or request the <code>INTERNET</code> permission.</li>
+            <li><strong>External links:</strong> buttons such as “Open dataset on GitHub”, “NHAI RajMargyatra”, “Report an issue”, the map attribution link or Google Maps links open your browser or the relevant app. Those destinations receive the request directly from the app you chose, under their own privacy policies.</li>
           </ul>
           <p>We do not sell, rent or share personal information. We hold no personal information to share.</p>
 
@@ -97,12 +95,11 @@
             <table class="legal-table">
               <thead><tr><th>Permission</th><th>Why the app asks for it</th></tr></thead>
               <tbody>
-                <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Load OpenStreetMap tiles when you open the map.</td></tr>
                 <tr><td><code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code></td><td>Optional, on-device distance sorting on the Nearby screen.</td></tr>
               </tbody>
             </table>
           </div>
-          <p>The app does not request contacts, camera, microphone, storage, SMS, phone state or background location. The dialer opens through Android's <code>ACTION_DIAL</code> intent, which does not need a calling permission and does not place a call without your confirmation.</p>
+          <p>The app does not request internet, network state, contacts, camera, microphone, storage, SMS, phone state or background location. The dialer opens through Android's <code>ACTION_DIAL</code> intent, which does not need a calling permission and does not place a call without your confirmation.</p>
 
           <h2>6. Children's privacy</h2>
           <p>TollLocator is a general-audience utility and does not knowingly collect personal information from anyone, including children.</p>
@@ -141,12 +138,12 @@
         <a href="privacy.html">Privacy policy</a>
         <a href="https://github.com/ForceGT/india-toll-plazas" target="_blank" rel="noopener">Open dataset ↗</a>
         <a href="https://rajmargyatra.nhai.gov.in" target="_blank" rel="noopener">NHAI RajMargyatra ↗</a>
-        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap © ↗</a>
+        <a href="https://mapservice.gov.in/gismapservice/rest/services/BharatMapService/Admin_Boundary_District/MapServer/0" target="_blank" rel="noopener">NIC Bharat Maps / SoI ↗</a>
       </div>
     </div>
     <div class="wrap footer-bottom">
       <p>© <span data-year>2026</span> TollLocator</p>
-      <p class="footer-fine">Independent utility. Not affiliated with or endorsed by NHAI, MoRTH, any toll operator or the upstream dataset maintainers. Toll data snapshot: 07 Jul 2026. Always confirm fares at the plaza.</p>
+      <p class="footer-fine">Independent utility. Not affiliated with or endorsed by NHAI, MoRTH, NIC, Survey of India, any toll operator or the upstream dataset maintainers. Toll data snapshot: 07 Jul 2026. India map: NIC Bharat Maps / Survey of India. Always confirm fares at the plaza.</p>
     </div>
   </footer>
 
