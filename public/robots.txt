@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tolllocator.cloud.run/sitemap.xml
+Sitemap: https://tolllocator.onrender.com/sitemap.xml
