@@ -40,7 +40,7 @@
     <section class="legal-hero">
       <div class="wrap">
         <h1>Privacy Policy</h1>
-        <p>TollLocator is built to work without an account, without ads and without analytics. It is also fully offline — the app does not request internet access. This page explains every piece of data the app touches — in plain language.</p>
+        <p>TollLocator is built to work without an account, without ads and without analytics. The toll database, the India-only map and both app languages (English and हिंदी) are bundled and work offline; internet permission is declared for voice recognition and future online features. This page explains every piece of data the app touches — in plain language.</p>
         <div class="legal-meta">
           <span>Effective 26 December 2026</span>
           <span>App: TollLocator (com.tolllocator)</span>
@@ -57,7 +57,8 @@
           <div class="legal-summary" aria-label="Summary">
             <div><strong>Location</strong><span>Used only on-device when you open Nearby to sort plazas by distance. Never uploaded, never stored by us.</span></div>
             <div><strong>Saved data</strong><span>Favourites, your trip, recent searches and vehicle choice live in private app storage on your phone.</span></div>
-            <div><strong>India-only map</strong><span>Bundled offline with official NIC Bharat Maps / Survey of India-derived state boundaries and an open-source National Highways overlay. No map tiles or network requests.</span></div>
+            <div><strong>India-only map</strong><span>Bundled offline with official NIC Bharat Maps / Survey of India-derived state boundaries and an open-source National Highways overlay. No map tiles; search, map, trip and both languages work without any network.</span></div>
+            <div><strong>Voice commands</strong><span>The mic button opens Android’s system speech recognizer. TollLocator receives only the recognized text and processes it on-device; it does not record or store audio.</span></div>
             <div><strong>No trackers</strong><span>No advertising IDs, no crash analytics, no attribution SDKs, no accounts, no servers receiving your data.</span></div>
           </div>
 
@@ -71,7 +72,7 @@
             <li>You can deny permission, choose approximate location, or revoke access at any time in Android Settings → Apps → TollLocator → Permissions.</li>
             <li>The app does not request background location.</li>
             <li>We do not store a location history and do not transmit your coordinates to us or to any third party.</li>
-            <li>The app has no internet permission, so it cannot transmit your location anywhere.</li>
+            <li>The app does not transmit your location anywhere; it is used only on-device for Nearby.</li>
           </ul>
 
           <h2>3. Data stored on your device</h2>
@@ -83,34 +84,43 @@
           </ul>
           <p>This data may be included in Android's own cloud backup or device-to-device transfer if you have enabled those device features; those backups are controlled by your Google account and device settings. You can remove local data at any time by clearing the app's storage or uninstalling the app.</p>
 
-          <h2>4. Network connections</h2>
+          <h2>4. Network connections and internet permission</h2>
           <ul>
-            <li><strong>No runtime network access:</strong> the toll plaza database and the India-only vector map (official NIC Bharat Maps state/UT boundaries derived from Survey of India data, plus the MIT-licensed datta07/INDIAN-SHAPEFILES national-highway overlay) are bundled inside the app. Search, plaza details, favourites, the trip calculator, the map and the guide all work offline. The app does not declare or request the <code>INTERNET</code> permission.</li>
+            <li><strong>Internet permission:</strong> the app declares <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>. They are used for voice recognition through the device’s system speech-recognition service and to allow future online features. TollLocator does not send your personal data, location or usage statistics to us.</li>
+            <li><strong>Offline by default:</strong> the toll plaza database, the India-only vector map (official NIC Bharat Maps state/UT boundaries derived from Survey of India data, plus the MIT-licensed datta07/INDIAN-SHAPEFILES national-highway overlay) and the English/Hindi interface are bundled inside the app. Search, plaza details, favourites, the trip calculator, the map, the guide and language switching all work without a network.</li>
             <li><strong>External links:</strong> buttons such as “Open dataset on GitHub”, “NHAI RajMargyatra”, “Report an issue”, the map attribution link or Google Maps links open your browser or the relevant app. Those destinations receive the request directly from the app you chose, under their own privacy policies.</li>
           </ul>
           <p>We do not sell, rent or share personal information. We hold no personal information to share.</p>
 
-          <h2>5. Permissions</h2>
+          <h2>5. Voice commands and microphone</h2>
+          <ul>
+            <li>Tapping the mic button on Home, Search or Map opens Android’s system speech-recognition UI (<code>RecognizerIntent</code>). TollLocator does not record, store or transmit audio itself and does not request the <code>RECORD_AUDIO</code> permission.</li>
+            <li>Your device’s speech-recognition service (for example Google Speech Services) captures your voice and converts it to text. On many devices this processing can use an internet connection and is governed by that speech provider’s privacy policy. On devices without a speech service, voice input is unavailable and the app shows a message; typing continues to work.</li>
+            <li>TollLocator receives only the recognized text (for example “open map” or “search NH 44”), interprets it on-device with the bundled voice-command parser, and uses it to navigate or fill the search field. Voice commands themselves are not stored. If a command leads to a search that you submit, that text is kept in recent searches like any typed search.</li>
+          </ul>
+
+          <h2>6. Permissions</h2>
           <div style="overflow-x:auto">
             <table class="legal-table">
               <thead><tr><th>Permission</th><th>Why the app asks for it</th></tr></thead>
               <tbody>
+                <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Voice recognition through Android’s system speech service, and future online features. App content (toll data, map, translations) is bundled.</td></tr>
                 <tr><td><code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code></td><td>Optional, on-device distance sorting on the Nearby screen.</td></tr>
               </tbody>
             </table>
           </div>
-          <p>The app does not request internet, network state, contacts, camera, microphone, storage, SMS, phone state or background location. The dialer opens through Android's <code>ACTION_DIAL</code> intent, which does not need a calling permission and does not place a call without your confirmation.</p>
+          <p>The app does not request the microphone permission (<code>RECORD_AUDIO</code>) — speech recording is performed by the system recognizer app, not by TollLocator. The app also does not request contacts, camera, storage, SMS, phone state or background location. The dialer opens through Android's <code>ACTION_DIAL</code> intent, which does not need a calling permission and does not place a call without your confirmation.</p>
 
-          <h2>6. Children's privacy</h2>
+          <h2>7. Children's privacy</h2>
           <p>TollLocator is a general-audience utility and does not knowingly collect personal information from anyone, including children.</p>
 
-          <h2>7. Data accuracy</h2>
+          <h2>8. Data accuracy</h2>
           <p>Toll fares, plaza status and contact details come from public sources and may be incomplete or outdated. The app includes a data snapshot date and asks you to confirm fares at the plaza. This privacy policy covers data handling only; it is not a guarantee of toll accuracy.</p>
 
-          <h2>8. Changes to this policy</h2>
+          <h2>9. Changes to this policy</h2>
           <p>If this policy changes, the effective date above will be updated and the new version published with the app. Material changes affecting data use will be noted in the release notes.</p>
 
-          <h2>9. Contact</h2>
+          <h2>10. Contact</h2>
           <p>Questions about privacy: use the developer contact details shown on the TollLocator Google Play listing.</p>
         </article>
       </div>
@@ -139,6 +149,7 @@
         <a href="https://github.com/ForceGT/india-toll-plazas" target="_blank" rel="noopener">Open dataset ↗</a>
         <a href="https://rajmargyatra.nhai.gov.in" target="_blank" rel="noopener">NHAI RajMargyatra ↗</a>
         <a href="https://mapservice.gov.in/gismapservice/rest/services/BharatMapService/Admin_Boundary_District/MapServer/0" target="_blank" rel="noopener">NIC Bharat Maps / SoI ↗</a>
+        <a href="https://github.com/datta07/INDIAN-SHAPEFILES" target="_blank" rel="noopener">Highways overlay (MIT) ↗</a>
       </div>
     </div>
     <div class="wrap footer-bottom">
